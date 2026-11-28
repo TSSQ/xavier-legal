@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Xavier — Expense Tracker · Privacy Policy</title>
+<meta name="description" content="Privacy Policy for Xavier — Expense Tracker. Xavier collects no personal data; everything stays on your device." />
+<style>
+  :root {
+    --bg: #0e1116;
+    --surface: #161b22;
+    --border: #263041;
+    --text: #e8edf4;
+    --muted: #9aa7b8;
+    --brand-a: #4f7cff;
+    --brand-b: #8b5cf6;
+    --radius: 14px;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f5f7fb;
+      --surface: #ffffff;
+      --border: #dfe5ee;
+      --text: #131a24;
+      --muted: #5a6675;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+  a { color: var(--brand-a); }
+
+  header { display: flex; align-items: center; gap: 16px; padding: 24px 0 8px; }
+  .mark {
+    width: 56px; height: 56px; border-radius: 16px; flex: none;
+    background: linear-gradient(135deg, var(--brand-a), var(--brand-b));
+    position: relative; box-shadow: 0 8px 24px rgba(79,124,255,.28);
+  }
+  .mark::before, .mark::after {
+    content: ""; position: absolute; top: 21px; width: 9px; height: 9px;
+    border-radius: 50%; background: #fff;
+  }
+  .mark::before { left: 15px; }
+  .mark::after { right: 15px; }
+  h1 { font-size: 24px; margin: 0; letter-spacing: -0.01em; }
+  .tagline { color: var(--muted); font-size: 14px; margin-top: 2px; }
+  .updated { color: var(--muted); font-size: 13px; margin: 20px 0 4px; }
+
+  .summary {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 18px 22px; margin: 20px 0 8px;
+    font-size: 16px;
+  }
+  .summary strong { color: var(--text); }
+
+  h2 {
+    font-size: 18px; margin: 34px 0 8px; letter-spacing: -0.01em;
+  }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0; padding-left: 20px; color: var(--text); }
+  li { margin: 6px 0; }
+  .muted { color: var(--muted); }
+
+  footer {
+    margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--border);
+    color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: space-between;
+  }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="mark" role="img" aria-label="Xavier logo"></div>
+      <div>
+        <h1>Privacy Policy</h1>
+        <div class="tagline">Xavier — Expense Tracker</div>
+      </div>
+    </header>
+
+    <p class="updated">Last updated: 28 November 2026</p>
+
+    <div class="summary">
+      <strong>The short version:</strong> Xavier collects no personal data. Your
+      expenses live only on your iPhone, encrypted at rest. There are no accounts
+      and no tracking, and nothing is ever sent to us — we run no servers.
+      One optional feature, <a href="#byok">Bring your own key</a> (and, inside
+      it, <a href="#assistant-mode">Assistant mode</a>), sends some of your data
+      to an AI provider <em>you</em> choose, using <em>your</em> account with
+      them. It is off unless you turn it on, and Xavier asks your permission
+      first.
+    </div>
+
+    <h2>Who this applies to</h2>
+    <p>
+      This policy covers the Xavier — Expense Tracker app for iOS (“Xavier”, “the
+      app”, “we”, “us”). By using Xavier you agree to this policy.
+    </p>
+
+    <h2>Data we collect</h2>
+    <p>
+      <strong>None.</strong> Xavier does not collect, sell, or share any personal
+      information. We have no servers that receive your data, no analytics or
+      advertising SDKs, and no account system. We cannot see your expenses — not
+      as a promise, but because there is no mechanism by which they could reach
+      us.
+    </p>
+    <p>
+      This remains true whether or not you use <a href="#byok">Bring your own
+      key</a>. That feature sends data from your phone directly to a provider you
+      have your own account with; it does not route through us, and we receive no
+      copy of it.
+    </p>
+
+    <h2>Where your data lives</h2>
+    <ul>
+      <li>
+        Your expenses, accounts, and settings are stored in a local database on
+        your iPhone, <strong>encrypted at rest</strong>.
+      </li>
+      <li>
+        There is no sign-up and no login. Xavier does not create an account or
+        collect an email address, name, or device identifier.
+      </li>
+    </ul>
+
+    <h2>Backups</h2>
+    <p>
+      If you choose to back up your data, the backup is written to
+      <strong>your own iCloud account</strong>, managed by Apple under
+      <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple’s privacy
+      policy</a>. Backups never pass through any infrastructure operated by us.
+    </p>
+
+    <h2>Camera and photos</h2>
+    <p>
+      If you scan a receipt, Xavier uses your camera (or a photo you pick) only to
+      read the receipt on your device, using Apple’s built-in on-device text
+      recognition. Access is requested only when you use that feature.
+    </p>
+    <p>
+      <strong>Receipt images are never uploaded anywhere</strong> — not to us, not
+      to any AI provider, not to anyone. This is true even with
+      <a href="#byok">Bring your own key</a> switched on: no photo is ever sent
+      off your device.
+    </p>
+    <p>
+      If you use your own OpenAI or Anthropic key, the <em>text</em> Xavier reads
+      from a receipt you scan can be sent to that provider so it can draft the
+      entry — see <a href="#scans">Scanned receipts</a> below. That happens only
+      after you allow it.
+    </p>
+
+    <h2>Face ID</h2>
+    <p>
+      You can optionally lock the app with Face ID. Authentication is handled
+      entirely by iOS — your biometric data is never accessed by, or shared with,
+      Xavier.
+    </p>
+
+    <h2>The assistant</h2>
+    <p>
+      By default, Xavier’s assistant runs on <strong>Apple’s on-device Foundation
+      Models</strong>, built into iOS. Nothing you type into the assistant leaves
+      your iPhone, and no key or account is required.
+    </p>
+
+    <h2 id="byok">Bring your own key (optional, off by default)</h2>
+    <p>
+      You can optionally supply your own API key from OpenAI or Anthropic, in
+      Settings → Bring your own key, to use that provider’s model instead of the on-device
+      one. This is <strong>switched off unless you turn it on</strong>. When it is
+      on, your requests go <strong>directly from your iPhone to that provider</strong>,
+      using your key and your own billing relationship with them. They never pass
+      through any infrastructure we operate — we operate none — and we receive no
+      copy of them.
+    </p>
+    <p><strong>What is sent to the provider you chose:</strong></p>
+    <ul>
+      <li>The text of the request you typed into the assistant.</li>
+      <li>
+        <strong>The names of your accounts, payees and categories</strong>, so the
+        assistant can match what you wrote against entries you already have. For
+        example, if you have a payee named “Kopitiam” and an account named “DBS
+        Savings”, those names are included.
+      </li>
+      <li>Your device’s current date and time.</li>
+      <li>
+        <strong>For questions</strong> (“how much did I spend on food?”), the results
+        your phone works out locally to answer that specific question. These can
+        include totals and account balances, and up to 20 matching transactions —
+        each with its date, amount, type, payee, category, account and note.
+      </li>
+    </ul>
+    <p>
+      Xavier asks for your permission before it sends anything to a provider, and
+      asks again if you switch to a different provider.
+    </p>
+    <p id="scans">
+      <strong>Scanned receipts.</strong> Xavier reads a receipt photo on your
+      device (Apple Vision); the photo itself never leaves your device. If you use
+      your own OpenAI or Anthropic key, the text Xavier reads from a receipt you
+      scan can be sent to that provider, with your account, category and payee
+      names, so it can draft the entry — only after you allow it. If you set up
+      your key before this was added, Xavier asks you once at your next scan;
+      until you allow it, scans stay on your device.
+    </p>
+    <p><strong>What is never sent:</strong> your database as a whole — there is no
+      bulk upload or sync; your backups; receipt images or any other
+      photo; and your API key to anyone other than the provider it belongs to.
+      Your key is stored in the iOS Keychain on your device and is never recorded
+      in logs.
+    </p>
+    <p>
+      <strong>The provider’s own terms govern what they do with what you send
+      them</strong>, including how long they keep it and whether they use it to
+      improve their models. That is a relationship between you and them, under the
+      account and key you supplied; we are not a party to it and have no visibility
+      into it. Please read their policies:
+      <a href="https://openai.com/policies/privacy-policy" rel="noopener">OpenAI</a>
+      ·
+      <a href="https://www.anthropic.com/legal/privacy" rel="noopener">Anthropic</a>.
+    </p>
+    <p>
+      <strong>To turn it off:</strong> switch Bring your own key off in Settings →
+      Bring your own key and delete the stored key there. The assistant returns to running
+      entirely on your device. Deleting the app removes the key from the Keychain
+      along with your data. Data already sent to a provider is managed through your
+      account with that provider.
+    </p>
+
+    <h2 id="assistant-mode">Assistant mode (optional, off by default)</h2>
+    <p>
+      If you use your own OpenAI or Anthropic key, you can also turn on Assistant
+      mode in Settings → Bring your own key. Xavier asks your permission first,
+      separately for each provider. With it on, Xavier sends your chosen provider:
+    </p>
+    <ul>
+      <li>what you type;</li>
+      <li>your account, category and payee names;</li>
+      <li>your recent conversation with Xavier today, including what it drafted
+        and whether you saved it;</li>
+      <li>past transactions and balances Xavier looks up to answer you or to draft
+        an entry;</li>
+      <li>the text Xavier reads from a receipt you scan (the photo itself never
+        leaves your device).</li>
+    </ul>
+    <p>
+      <em>Example:</em> you type “coffee 4.50”. Xavier may send that text, your
+      account names (“Visa”, “Cash”), your categories and payees, today’s earlier
+      messages (“lunch 12 at Subway” and that you saved it), and a few of your past
+      coffee purchases (payee, category, account, amount, date) so it can suggest
+      the same payee and account.
+    </p>
+    <p>
+      It is sent directly from your device to your provider using your own API
+      key, under your own account with them; their terms and data retention
+      apply. It never passes through us and nothing reaches us — we run no server.
+      Classic Bring your own key and the on-device assistant keep working without
+      it.
+    </p>
+    <p>
+      <strong>To withdraw:</strong> turn Assistant mode off in Settings → Bring
+      your own key (one tap, takes effect immediately, and Xavier asks again if you
+      turn it back on). Turning off “Use my own key” also stops everything being
+      sent to the provider, but only pauses it: if you turn it back on, Assistant
+      mode resumes as you left it — switch Assistant mode off first to withdraw
+      that permission.
+    </p>
+
+    <h2>Third parties</h2>
+    <p>
+      Xavier includes no third-party analytics, advertising, or tracking SDKs, and
+      no data is shared with anyone for advertising, profiling, or any purpose of
+      our own. The only circumstance in which your data reaches a third party is
+      <a href="#byok">Bring your own key</a> (including
+      <a href="#assistant-mode">Assistant mode</a>), which you switch on yourself,
+      using your own account with the provider you pick.
+    </p>
+
+    <h2>Children’s privacy</h2>
+    <p>
+      Xavier is rated 4+ and collects no data from anyone, including children under 13.
+      <a href="#byok">Bring your own key</a> requires an API key from an AI provider,
+      which those providers do not issue to children; it is off by default and the
+      app is fully usable without it.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      If this policy changes, we’ll update this page and revise the “last updated”
+      date above. Material changes will be reflected here before they take effect.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about privacy? Email
+      <a href="mailto:taedevelops@gmail.com?subject=Xavier%20privacy">taedevelops@gmail.com</a>.
+    </p>
+
+    <footer>
+      <span>© 2026 Xavier — Expense Tracker</span>
+      <span><a href="./">Support</a> · <a href="mailto:taedevelops@gmail.com">taedevelops@gmail.com</a></span>
+    </footer>
+  </div>
+</body>
+</html>
